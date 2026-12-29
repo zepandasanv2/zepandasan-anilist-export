@@ -1,16 +1,16 @@
 Studio,Anime Count,Total Episodes,User Mean Score,Community Mean Score,Score Delta
-A-1 Pictures,30,272,78,78.62,'-0.62
-MAPPA,24,238,86.67,80.13,6.54
+A-1 Pictures,30,272,78,78.59,'-0.59
+MAPPA,24,238,86.67,80.04,6.63
 MADHOUSE,19,392,86,78.11,7.89
 WIT STUDIO,19,177,94,78.33,15.67
-Production I.G,17,219,96.67,77.65,19.02
+Production I.G,17,219,96.67,77.53,19.14
 Toei Animation,16,1152,84.29,73.88,10.41
-CloverWorks,13,111,80,76.83,3.17
+CloverWorks,13,111,80,76.5,3.5
 J.C.STAFF,12,222,91.43,76.17,15.26
-LIDENFILMS,10,69,100,69.7,30.3
+LIDENFILMS,10,69,100,69.6,30.4
 TMS Entertainment,10,66,70,79.11,'-9.11
 Lerche,9,103,70,75.11,'-5.11
-OLM,9,93,,76.25,
+OLM,9,93,,76.13,
 bones,8,141,97.5,80,17.5
 Sunrise,7,302,95,78.57,16.43
 Studio DEEN,7,45,85,77.14,7.86
@@ -18,17 +18,17 @@ WHITE FOX,7,133,90,83.43,6.57
 Studio Pierrot,6,114,68,73.83,'-5.83
 david production,6,125,70,76.33,'-6.33
 Doga Kobo,6,38,,80.8,
-ufotable,6,64,,82.5,
+ufotable,6,64,,82.33,
 P.A.WORKS,5,32,,79,
-Drive,5,44,,75.8,
+Drive,5,44,,75.6,
 Brain's Base,4,33,100,71.5,28.5
 Zero-G,4,36,100,71,29
 ZEXCS,4,20,,75,
 SynergySP,3,23,100,74.67,25.33
 A.C.G.T.,3,48,100,70.33,29.67
-Okuruto Noboru,3,20,90,69.67,20.33
+Okuruto Noboru,3,20,90,69.33,20.67
 Shaft,3,32,,79,
-Science SARU,3,24,,80,
+Science SARU,3,24,,79.67,
 domerica,3,33,,74.33,
 Kyoto Animation,3,14,,83.67,
 Felix Film,3,37,,75.67,
@@ -63,7 +63,7 @@ Studio Blanc,1,1,,61,
 Xebec,1,0,,68,
 Liber,1,12,,73,
 Seven Arcs,1,5,,77,
-Quad,1,2,,57,
+Quad,1,2,,56,
 Tokyo Movie Shinsha,1,36,,70,
 BELLNOX FILMS,1,0,,69,
 BLADE,1,2,,70,
@@ -82,10 +82,10 @@ GARDEN,1,0,,73,
 Studio Chizu,1,0,,71,
 Studio Bind,1,2,,81,
 CLAP,1,0,,80,
-E&H Production,1,3,,64,
+E&H Production,1,3,,63,
 CONNECT,1,1,,74,
 Seven,1,0,,63,
-Signal.MD,1,168,,58,
+Signal.MD,1,168,,57,
 Studio M2,1,1,,84,
 Studio PuYUKAI,1,0,,65,
 Lay-duce,1,2,,76,
